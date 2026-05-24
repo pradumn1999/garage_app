@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "GAR-SB-.#####",
+ "creation": "2026-05-22 14:15:49.305797",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "vehicle",
+  "packege",
+  "preferred_date",
+  "pickup_required",
+  "status",
+  "assigned_mechanic",
+  "estimate_price",
+  "addons",
+  "pickup_fee",
+  "package_price",
+  "assigned_rider"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "unique": 1
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle",
+   "options": "Customer Vehicle"
+  },
+  {
+   "fieldname": "packege",
+   "fieldtype": "Link",
+   "label": "Package",
+   "options": "Service Package"
+  },
+  {
+   "fieldname": "preferred_date",
+   "fieldtype": "Data",
+   "label": "Preferred Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "pickup_required",
+   "fieldtype": "Check",
+   "label": "Pickup Required"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Booked\nPickup Sent\nIn Service\nApproval Pending\nQC Check\nQC Failed\nOut For Drop\nDelivered\nCancelled"
+  },
+  {
+   "fieldname": "assigned_mechanic",
+   "fieldtype": "Link",
+   "label": "Assigned Mechanic",
+   "options": "Garage Mechanic"
+  },
+  {
+   "fieldname": "estimate_price",
+   "fieldtype": "Currency",
+   "label": "Estimate Price"
+  },
+  {
+   "fieldname": "addons",
+   "fieldtype": "Table",
+   "label": "Addons",
+   "options": "Booking Addon"
+  },
+  {
+   "fieldname": "pickup_fee",
+   "fieldtype": "Currency",
+   "label": "Pickup Fee"
+  },
+  {
+   "fieldname": "package_price",
+   "fieldtype": "Currency",
+   "label": "Package Price"
+  },
+  {
+   "fieldname": "assigned_rider",
+   "fieldtype": "Link",
+   "label": "Assigned Rider",
+   "options": "Garage Rider"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-24 12:25:55.444259",
+ "modified_by": "Administrator",
+ "module": "Garage App",
+ "name": "Service Booking",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
